@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -31,10 +32,12 @@
       flex-direction: column;
       align-items: center;
     }
+
     .grad-card:hover {
       border-color: var(--accent);
       transform: translateY(-3px);
     }
+
     .grad-avatar {
       width: 64px;
       height: 64px;
@@ -51,9 +54,26 @@
       overflow: hidden;
       flex-shrink: 0;
     }
-    .grad-avatar img { width: 100%; height: 100%; object-fit: cover; }
-    .grad-name { font-weight: 700; font-size: 0.95rem; margin-bottom: 0.2rem; }
-    .grad-role { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.5rem; line-height: 1.4; }
+
+    .grad-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .grad-name {
+      font-weight: 700;
+      font-size: 0.95rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .grad-role {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+
     .grad-meta {
       display: flex;
       align-items: center;
@@ -62,6 +82,7 @@
       flex-wrap: wrap;
       margin-bottom: 0.6rem;
     }
+
     .grad-country {
       font-size: 0.8rem;
       color: var(--text-muted);
@@ -69,6 +90,7 @@
       align-items: center;
       gap: 4px;
     }
+
     .grad-group-pill {
       background: var(--bg-card);
       border: 1px solid var(--border);
@@ -77,10 +99,11 @@
       font-size: 0.75rem;
       color: var(--text-muted);
     }
+
     .grad-badge {
       display: inline-block;
-      background: rgba(245,197,24,0.1);
-      border: 1px solid rgba(245,197,24,0.3);
+      background: rgba(245, 197, 24, 0.1);
+      border: 1px solid rgba(245, 197, 24, 0.3);
       color: var(--accent);
       border-radius: 100px;
       padding: 2px 10px;
@@ -88,16 +111,24 @@
       font-weight: 600;
       margin-bottom: 0.5rem;
     }
+
     .grad-linkedin {
       color: var(--accent);
       font-size: 0.82rem;
       text-decoration: none;
-      border: 1px solid rgba(245,197,24,0.3);
+      border: 1px solid rgba(245, 197, 24, 0.3);
       border-radius: 100px;
       padding: 3px 12px;
       transition: background 0.2s;
     }
-    .grad-linkedin:hover { background: rgba(245,197,24,0.1); }
+
+    .grad-linkedin:hover {
+      background: rgba(245, 197, 24, 0.1);
+    }
+
+    .grad-linkedin+.grad-linkedin {
+      margin-top: 0.4rem;
+    }
 
     .graduates-grid {
       display: grid;
@@ -116,7 +147,10 @@
       border: 1px solid var(--border);
       border-radius: var(--radius);
     }
-    .stats-bar .stat .num { font-size: 1.5rem; }
+
+    .stats-bar .stat .num {
+      font-size: 1.5rem;
+    }
 
     .tab-live {
       display: inline-block;
@@ -126,11 +160,15 @@
       font-size: 0.7rem;
       font-weight: 700;
       letter-spacing: 0.02em;
-      background: rgba(232,160,32,0.16);
+      background: rgba(232, 160, 32, 0.16);
       color: var(--accent);
       vertical-align: middle;
     }
-    .cohort-tab.active .tab-live { background: rgba(255,255,255,0.25); color: #fff; }
+
+    .cohort-tab.active .tab-live {
+      background: rgba(255, 255, 255, 0.25);
+      color: #fff;
+    }
 
     .cohort-ongoing {
       max-width: 620px;
@@ -141,6 +179,7 @@
       border-radius: var(--radius);
       padding: 2.25rem 1.75rem;
     }
+
     .cohort-ongoing-badge {
       display: inline-block;
       margin-bottom: 1rem;
@@ -148,10 +187,15 @@
       border-radius: 100px;
       font-size: 0.78rem;
       font-weight: 700;
-      background: rgba(232,160,32,0.14);
+      background: rgba(232, 160, 32, 0.14);
       color: var(--accent);
     }
-    .cohort-ongoing h3 { font-size: 1.25rem; margin: 0 0 0.6rem; }
+
+    .cohort-ongoing h3 {
+      font-size: 1.25rem;
+      margin: 0 0 0.6rem;
+    }
+
     .cohort-ongoing p {
       font-size: 0.95rem;
       color: var(--text-muted);
@@ -159,6 +203,7 @@
       max-width: 460px;
       line-height: 1.6;
     }
+
     .cohort-ongoing-cta {
       display: inline-block;
       background: var(--accent);
@@ -169,7 +214,10 @@
       border-radius: 100px;
       text-decoration: none;
     }
-    .cohort-ongoing-cta:hover { background: var(--accent-hover); }
+
+    .cohort-ongoing-cta:hover {
+      background: var(--accent-hover);
+    }
 
     .stats-note {
       text-align: center;
@@ -185,6 +233,7 @@
       gap: 0.5rem;
       margin-bottom: 2rem;
     }
+
     .country-chip {
       background: var(--bg-card);
       border: 1px solid var(--border);
@@ -195,7 +244,9 @@
       cursor: pointer;
       transition: all 0.2s;
     }
-    .country-chip:hover, .country-chip.active {
+
+    .country-chip:hover,
+    .country-chip.active {
       border-color: var(--accent);
       color: var(--accent);
     }
@@ -203,13 +254,14 @@
   <!-- Privacy-friendly analytics by Plausible -->
   <script async src="https://plausible.io/js/pa-isTDnvtQx3_9IGhfBm8QR.js"></script>
   <script>
-    window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+    window.plausible = window.plausible || function () { (plausible.q = plausible.q || []).push(arguments) }, plausible.init = plausible.init || function (i) { plausible.o = i || {} };
     plausible.init()
   </script>
 </head>
+
 <body>
 
-<nav id="navbar">
+  <nav id="navbar">
   <div class="nav-inner">
     <a href="index.html" class="nav-logo">
       <div class="logo-icon">DMI</div>
@@ -292,80 +344,90 @@
   </div>
 </nav>
 
-<section style="padding: 4rem 2rem 5rem; background: var(--bg-card); border-bottom: 1px solid var(--border);">
-  <div class="container">
+  <section style="padding: 4rem 2rem 5rem; background: var(--bg-card); border-bottom: 1px solid var(--border);">
+    <div class="container">
 
-    <div class="section-label">Alumni</div>
-    <h2 class="section-title">🎓 Graduated Students</h2>
-    <p class="section-sub">Proud alumni who completed the full 14-week DevOps Micro Internship program and are now working in cloud & DevOps roles worldwide.</p>
-    <div data-cohort-show hidden style="text-align:center;margin:0 0 2rem;">
-      <a data-cohort-cta href="#" class="btn-primary">Join Cohort 4</a>
-    </div>
-
-    <!-- Cohort Tabs -->
-    <div class="cohort-tabs">
-      <button class="cohort-tab active" data-cohort="1">Cohort 1</button>
-      <button class="cohort-tab" data-cohort="2">Cohort 2</button>
-      <button class="cohort-tab" data-cohort="3">Cohort 3 <span class="tab-live">Ongoing</span></button>
-    </div>
-
-    <!-- Stats bar -->
-    <div class="stats-bar" id="statsBar">
-      <div class="stat"><span class="num" id="statApplied">—</span><span class="label">Applications Received</span></div>
-      <div class="stat"><span class="num" id="statSelected">—</span><span class="label">Students Selected</span></div>
-      <div class="stat" id="statTotalWrap"><span class="num" id="statTotal">—</span><span class="label">Graduates</span></div>
-      <div class="stat" id="statCompletionWrap"><span class="num" id="statCompletion">—</span><span class="label">Completion Rate</span></div>
-      <div class="stat" id="statCountriesWrap"><span class="num" id="statCountries">—</span><span class="label">Countries Represented</span></div>
-      <div class="stat" id="statCertifiedWrap"><span class="num">✓</span><span class="label">Certified by DMI</span></div>
-      <div class="stat" id="statOngoingWrap" style="display:none;"><span class="num" style="font-size:1.05rem;">In progress</span><span class="label">Currently Running</span></div>
-      <div class="stat" id="statTopWrap" style="display:none;"><span class="num" id="statTop" style="font-size:1rem;">—</span><span class="label">Top Scorer</span></div>
-    </div>
-    <p class="stats-note" id="statsNote">Completion rate = graduates ÷ students selected into the cohort.</p>
-
-    <!-- Graduate placement callout -->
-    <div id="placementCallout" style="max-width:640px;margin:0 auto 2rem;background:var(--bg-card2);border:1px solid var(--border);border-radius:12px;padding:1.1rem 1.4rem;text-align:center;">
-      <p style="font-size:0.92rem;color:var(--text);margin:0;">
-        <strong>Graduated?</strong> Apply for mentor-vetted placement support —
-        <a href="placement.html" style="color:var(--accent);font-weight:700;">see how it works →</a>
-      </p>
-    </div>
-
-    <!-- Country filter chips -->
-    <div class="country-flags" id="countryChips"></div>
-
-    <!-- Search -->
-    <div id="gradSearchWrap" style="display:flex;justify-content:center;margin-bottom:1.5rem;">
-      <input id="gradSearch" type="text" placeholder="Search by name…"
-        style="background:var(--bg-card2);border:1px solid var(--border);border-radius:100px;padding:10px 20px;color:var(--text);font-size:0.95rem;width:100%;max-width:380px;outline:none;transition:border-color 0.2s;"
-        onfocus="this.style.borderColor='var(--accent)'" onblur="this.style.borderColor='var(--border)'">
-    </div>
-
-    <!-- Result count -->
-    <p id="gradCount" style="text-align:center;color:var(--text-muted);font-size:0.875rem;margin-bottom:1rem;"></p>
-
-    <!-- Grid -->
-    <div class="graduates-grid" id="graduatesGrid">
-      <div style="color:var(--text-muted);font-size:0.95rem;padding:2rem 0;grid-column:1/-1;text-align:center;">
-        <div class="lb-spinner" style="margin:0 auto 1rem;"></div>
-        Loading graduates…
+      <div class="section-label">Alumni</div>
+      <h2 class="section-title">🎓 Graduated Students</h2>
+      <p class="section-sub">Proud alumni who completed the full 14-week DevOps Micro Internship program and are now
+        working in cloud & DevOps roles worldwide.</p>
+      <div data-cohort-show hidden style="text-align:center;margin:0 0 2rem;">
+        <a data-cohort-cta href="#" class="btn-primary">Join Cohort 4</a>
       </div>
+
+      <!-- Cohort Tabs -->
+      <div class="cohort-tabs">
+        <button class="cohort-tab active" data-cohort="1">Cohort 1</button>
+        <button class="cohort-tab" data-cohort="2">Cohort 2</button>
+        <button class="cohort-tab" data-cohort="3">Cohort 3</button>
+      </div>
+
+      <!-- Stats bar -->
+      <div class="stats-bar" id="statsBar">
+        <div class="stat"><span class="num" id="statApplied">—</span><span class="label">Applications Received</span>
+        </div>
+        <div class="stat"><span class="num" id="statSelected">—</span><span class="label">Students Selected</span></div>
+        <div class="stat" id="statTotalWrap"><span class="num" id="statTotal">—</span><span
+            class="label">Graduates</span></div>
+        <div class="stat" id="statCompletionWrap"><span class="num" id="statCompletion">—</span><span
+            class="label">Completion Rate</span></div>
+        <div class="stat" id="statCountriesWrap"><span class="num" id="statCountries">—</span><span
+            class="label">Countries Represented</span></div>
+        <div class="stat" id="statCertifiedWrap"><span class="num">✓</span><span class="label">Certified by DMI</span>
+        </div>
+        <div class="stat" id="statOngoingWrap" style="display:none;"><span class="num" style="font-size:1.05rem;">In
+            progress</span><span class="label">Currently Running</span></div>
+        <div class="stat" id="statTopWrap" style="display:none;"><span class="num" id="statTop"
+            style="font-size:1rem;">—</span><span class="label">Top Scorer</span></div>
+      </div>
+      <p class="stats-note" id="statsNote">Completion rate = graduates ÷ students selected into the cohort.</p>
+
+      <!-- Graduate placement callout -->
+      <div id="placementCallout"
+        style="max-width:640px;margin:0 auto 2rem;background:var(--bg-card2);border:1px solid var(--border);border-radius:12px;padding:1.1rem 1.4rem;text-align:center;">
+        <p style="font-size:0.92rem;color:var(--text);margin:0;">
+          <strong>Graduated?</strong> Apply for mentor-vetted placement support —
+          <a href="placement.html" style="color:var(--accent);font-weight:700;">see how it works →</a>
+        </p>
+      </div>
+
+      <!-- Country filter chips -->
+      <div class="country-flags" id="countryChips"></div>
+
+      <!-- Search -->
+      <div id="gradSearchWrap" style="display:flex;justify-content:center;margin-bottom:1.5rem;">
+        <input id="gradSearch" type="text" placeholder="Search by name…"
+          style="background:var(--bg-card2);border:1px solid var(--border);border-radius:100px;padding:10px 20px;color:var(--text);font-size:0.95rem;width:100%;max-width:380px;outline:none;transition:border-color 0.2s;"
+          onfocus="this.style.borderColor='var(--accent)'" onblur="this.style.borderColor='var(--border)'">
+      </div>
+
+      <!-- Result count -->
+      <p id="gradCount" style="text-align:center;color:var(--text-muted);font-size:0.875rem;margin-bottom:1rem;"></p>
+
+      <!-- Grid -->
+      <div class="graduates-grid" id="graduatesGrid">
+        <div style="color:var(--text-muted);font-size:0.95rem;padding:2rem 0;grid-column:1/-1;text-align:center;">
+          <div class="lb-spinner" style="margin:0 auto 1rem;"></div>
+          Loading graduates…
+        </div>
+      </div>
+
+      <!-- Ongoing cohort panel (shown instead of the grid while a cohort is still running) -->
+      <div id="cohortOngoing" class="cohort-ongoing" style="display:none;">
+        <span class="cohort-ongoing-badge">● Cohort 3 in progress</span>
+        <h3>This cohort hasn't graduated yet</h3>
+        <p id="cohortOngoingBody"></p>
+        <a class="cohort-ongoing-cta" href="leaderboard.html">📊 Follow them on the live leaderboard →</a>
+      </div>
+
+      <!-- Pagination -->
+      <div id="gradPagination" style="display:flex;justify-content:center;gap:0.5rem;flex-wrap:wrap;margin-top:2rem;">
+      </div>
+
     </div>
+  </section>
 
-    <!-- Ongoing cohort panel (shown instead of the grid while a cohort is still running) -->
-    <div id="cohortOngoing" class="cohort-ongoing" style="display:none;">
-      <span class="cohort-ongoing-badge">● Cohort 3 in progress</span>
-      <h3>This cohort hasn't graduated yet</h3>
-      <p id="cohortOngoingBody"></p>
-      <a class="cohort-ongoing-cta" href="leaderboard.html">📊 Follow them on the live leaderboard →</a>
-    </div>
-
-    <!-- Pagination -->
-    <div id="gradPagination" style="display:flex;justify-content:center;gap:0.5rem;flex-wrap:wrap;margin-top:2rem;"></div>
-
-  </div>
-</section>
-
-<footer>
+  <footer>
   <a href="index.html" class="footer-logo">
     <div class="logo-icon">DMI</div>
     <span style="color:#fff;font-weight:700;font-size:1rem;">DevOps Micro Internship</span>
@@ -381,147 +443,147 @@
   <p style="margin-top:1rem; font-size:0.82rem;">&copy; 2026 DevOps Micro Internship. All rights reserved.</p>
 </footer>
 
-<script src="app.js"></script>
-<script src="cohort-popup.js"></script>
-<script src="cohort-cta.js"></script>
+  <script src="app.js"></script>
+  <script src="cohort-popup.js"></script>
+  <script src="cohort-cta.js"></script>
   <script src="pixel-consent.js"></script>
   <script src="whatsapp-chat.js"></script>
-<script>
-  const COUNTRY_FLAGS = {
-    'India': '🇮🇳', 'Nigeria': '🇳🇬', 'Australia': '🇦🇺', 'Nepal': '🇳🇵',
-    'Sri Lanka': '🇱🇰', 'Bangladesh': '🇧🇩', 'Germany': '🇩🇪', 'Austria': '🇦🇹',
-    'UK': '🇬🇧', 'Sweden': '🇸🇪', 'Finland': '🇫🇮', 'USA': '🇺🇸',
-    'Canada': '🇨🇦', 'Kenya': '🇰🇪', 'Ghana': '🇬🇭', 'Pakistan': '🇵🇰',
-    'Philippines': '🇵🇭', 'Uganda': '🇺🇬', 'Tanzania': '🇹🇿', 'South Africa': '🇿🇦'
-  };
+  <script>
+    const COUNTRY_FLAGS = {
+      'India': '🇮🇳', 'Nigeria': '🇳🇬', 'Australia': '🇦🇺', 'Nepal': '🇳🇵',
+      'Sri Lanka': '🇱🇰', 'Bangladesh': '🇧🇩', 'Germany': '🇩🇪', 'Austria': '🇦🇹',
+      'UK': '🇬🇧', 'Sweden': '🇸🇪', 'Finland': '🇫🇮', 'USA': '🇺🇸',
+      'Canada': '🇨🇦', 'Kenya': '🇰🇪', 'Ghana': '🇬🇭', 'Pakistan': '🇵🇰',
+      'Philippines': '🇵🇭', 'Uganda': '🇺🇬', 'Tanzania': '🇹🇿', 'South Africa': '🇿🇦'
+    };
 
-  function flag(country) {
-    return COUNTRY_FLAGS[country] || '🌍';
-  }
-
-  function initials(name) {
-    return name.split(' ').map(w => w[0]).slice(0, 2).join('').toUpperCase();
-  }
-
-  function escHtml(str) {
-    if (!str) return '';
-    return str.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
-  }
-
-  let allGrads = { 1: [], 2: [], 3: [] };
-  let activeCohort = 1;
-  let gradSearch = '';
-  let activeCountry = 'all';
-  let activeGroup = 'all';
-  let currentPage = 1;
-  const PAGE_SIZE = 48;
-
-  // Selection funnel per cohort — historical figures, not derivable from the
-  // graduate JSON, so they live here. C2 was capped at 271 deliberately, ahead
-  // of demand. C3 is still running: `ongoing` swaps the graduate wall for a
-  // pointer at the live leaderboard.
-  const COHORT_FUNNEL = {
-    1: { applied: 1680, selected: 100 },
-    2: { applied: 988,  selected: 271 },
-    // Cohort 3's roster has no country field (students.csv is username/name/
-    // group only), so `countries` is unset and that tile stays hidden. Set it
-    // to a number here once the figure is known and the tile appears.
-    3: { applied: 1421, selected: 182, ongoing: true, countries: null }
-  };
-
-  function isOngoing() {
-    const f = COHORT_FUNNEL[activeCohort];
-    return !!(f && f.ongoing && (allGrads[activeCohort] || []).length === 0);
-  }
-
-  function updateStats(data) {
-    const countries = new Set(data.map(g => g.country).filter(Boolean));
-    const funnel = COHORT_FUNNEL[activeCohort];
-    const ongoing = isOngoing();
-
-    document.getElementById('statApplied').textContent = funnel ? funnel.applied.toLocaleString() : '—';
-    document.getElementById('statSelected').textContent = funnel ? funnel.selected.toLocaleString() : '—';
-    document.getElementById('statCompletion').textContent =
-      funnel && funnel.selected ? Math.round((data.length / funnel.selected) * 100) + '%' : '—';
-    document.getElementById('statTotal').textContent = data.length;
-    // A running cohort has no graduate JSON to count countries from, so it
-    // falls back to a figure stated in COHORT_FUNNEL, if there is one.
-    const countryCount = ongoing ? (funnel && funnel.countries) : countries.size;
-    document.getElementById('statCountries').textContent = countryCount || '—';
-
-    // A cohort that hasn't finished has no graduates, countries or completion
-    // rate yet — showing zeroes would read as a failed cohort, so hide them.
-    ['statTotalWrap','statCompletionWrap','statCertifiedWrap'].forEach(id => {
-      document.getElementById(id).style.display = ongoing ? 'none' : '';
-    });
-    document.getElementById('statCountriesWrap').style.display = countryCount ? '' : 'none';
-    document.getElementById('statOngoingWrap').style.display = ongoing ? '' : 'none';
-    document.getElementById('statsNote').style.display = ongoing ? 'none' : '';
-    const top = data.filter(g => g.total).sort((a,b) => b.total - a.total)[0];
-    const topWrap = document.getElementById('statTopWrap');
-    if (top) {
-      document.getElementById('statTop').textContent = top.name.split(' ')[0] + ' · ' + top.total.toLocaleString();
-      topWrap.style.display = '';
-    } else {
-      topWrap.style.display = 'none';
+    function flag(country) {
+      return COUNTRY_FLAGS[country] || '🌍';
     }
-  }
 
-  function buildCountryChips(data) {
-    const countries = [...new Set(data.map(g => g.country).filter(Boolean))].sort();
-    const container = document.getElementById('countryChips');
-    container.innerHTML = `<span class="country-chip active" data-country="all">🌍 All Countries</span>` +
-      countries.map(c => `<span class="country-chip" data-country="${escHtml(c)}">${flag(c)} ${escHtml(c)}</span>`).join('');
+    function initials(name) {
+      return name.split(' ').map(w => w[0]).slice(0, 2).join('').toUpperCase();
+    }
 
-    container.querySelectorAll('.country-chip').forEach(chip => {
-      chip.addEventListener('click', () => {
-        container.querySelectorAll('.country-chip').forEach(c => c.classList.remove('active'));
-        chip.classList.add('active');
-        activeCountry = chip.dataset.country;
-        renderGrads();
-      });
-    });
-  }
+    function escHtml(str) {
+      if (!str) return '';
+      return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
 
-  function renderGrads() {
-    let data = allGrads[activeCohort] || [];
+    let allGrads = { 1: [], 2: [], 3: [] };
+    let activeCohort = 1;
+    let gradSearch = '';
+    let activeCountry = 'all';
+    let activeGroup = 'all';
+    let currentPage = 1;
+    const PAGE_SIZE = 48;
 
-    const ongoing = isOngoing();
-    ['placementCallout','countryChips','gradSearchWrap','gradCount','graduatesGrid','gradPagination']
-      .forEach(id => { document.getElementById(id).style.display = ongoing ? 'none' : ''; });
-    document.getElementById('cohortOngoing').style.display = ongoing ? '' : 'none';
-    if (ongoing) {
+    // Selection funnel per cohort — historical figures, not derivable from the
+    // graduate JSON, so they live here. C2 was capped at 271 deliberately, ahead
+    // of demand. C3 is still running: `ongoing` swaps the graduate wall for a
+    // pointer at the live leaderboard.
+    const COHORT_FUNNEL = {
+      1: { applied: 1680, selected: 100 },
+      2: { applied: 988, selected: 271 },
+      // Cohort 3's roster has no country field (students.csv is username/name/
+      // group only), so `countries` is unset and that tile stays hidden. Set it
+      // to a number here once the figure is known and the tile appears.
+      3: { applied: 1421, selected: 182, ongoing: false, countries: null }
+    };
+
+    function isOngoing() {
       const f = COHORT_FUNNEL[activeCohort];
-      document.getElementById('cohortOngoingBody').textContent =
-        `${f.selected.toLocaleString()} students were selected from ${f.applied.toLocaleString()} applications. ` +
-        `They're working through the 14-week program right now — graduates will appear here once they finish.`;
-      return;
+      return !!(f && f.ongoing && (allGrads[activeCohort] || []).length === 0);
     }
 
-    if (activeGroup !== 'all') data = data.filter(g => String(g.group) === activeGroup);
-    if (activeCountry !== 'all') data = data.filter(g => g.country === activeCountry);
-    if (gradSearch) data = data.filter(g => g.name.toLowerCase().includes(gradSearch));
+    function updateStats(data) {
+      const countries = new Set(data.map(g => g.country).filter(Boolean));
+      const funnel = COHORT_FUNNEL[activeCohort];
+      const ongoing = isOngoing();
 
-    const total = data.length;
-    const totalPages = Math.ceil(total / PAGE_SIZE);
-    if (currentPage > totalPages) currentPage = 1;
+      document.getElementById('statApplied').textContent = funnel ? funnel.applied.toLocaleString() : '—';
+      document.getElementById('statSelected').textContent = funnel ? funnel.selected.toLocaleString() : '—';
+      document.getElementById('statCompletion').textContent =
+        funnel && funnel.selected ? Math.round((data.length / funnel.selected) * 100) + '%' : '—';
+      document.getElementById('statTotal').textContent = data.length;
+      // A running cohort has no graduate JSON to count countries from, so it
+      // falls back to a figure stated in COHORT_FUNNEL, if there is one.
+      const countryCount = ongoing ? (funnel && funnel.countries) : countries.size;
+      document.getElementById('statCountries').textContent = countryCount || '—';
 
-    const paged = data.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE);
+      // A cohort that hasn't finished has no graduates, countries or completion
+      // rate yet — showing zeroes would read as a failed cohort, so hide them.
+      ['statTotalWrap', 'statCompletionWrap', 'statCertifiedWrap'].forEach(id => {
+        document.getElementById(id).style.display = ongoing ? 'none' : '';
+      });
+      document.getElementById('statCountriesWrap').style.display = countryCount ? '' : 'none';
+      document.getElementById('statOngoingWrap').style.display = ongoing ? '' : 'none';
+      document.getElementById('statsNote').style.display = ongoing ? 'none' : '';
+      const top = data.filter(g => g.total).sort((a, b) => b.total - a.total)[0];
+      const topWrap = document.getElementById('statTopWrap');
+      if (top) {
+        document.getElementById('statTop').textContent = top.name.split(' ')[0] + ' · ' + top.total.toLocaleString();
+        topWrap.style.display = '';
+      } else {
+        topWrap.style.display = 'none';
+      }
+    }
 
-    document.getElementById('gradCount').textContent =
-      total > 0 ? `Showing ${paged.length} of ${total} graduates` : '';
+    function buildCountryChips(data) {
+      const countries = [...new Set(data.map(g => g.country).filter(Boolean))].sort();
+      const container = document.getElementById('countryChips');
+      container.innerHTML = `<span class="country-chip active" data-country="all">🌍 All Countries</span>` +
+        countries.map(c => `<span class="country-chip" data-country="${escHtml(c)}">${flag(c)} ${escHtml(c)}</span>`).join('');
 
-    const grid = document.getElementById('graduatesGrid');
+      container.querySelectorAll('.country-chip').forEach(chip => {
+        chip.addEventListener('click', () => {
+          container.querySelectorAll('.country-chip').forEach(c => c.classList.remove('active'));
+          chip.classList.add('active');
+          activeCountry = chip.dataset.country;
+          renderGrads();
+        });
+      });
+    }
 
-    if (total === 0) {
-      grid.innerHTML = `<div style="color:var(--text-muted);font-size:0.95rem;padding:2rem 0;grid-column:1/-1;text-align:center;">
+    function renderGrads() {
+      let data = allGrads[activeCohort] || [];
+
+      const ongoing = isOngoing();
+      ['placementCallout', 'countryChips', 'gradSearchWrap', 'gradCount', 'graduatesGrid', 'gradPagination']
+        .forEach(id => { document.getElementById(id).style.display = ongoing ? 'none' : ''; });
+      document.getElementById('cohortOngoing').style.display = ongoing ? '' : 'none';
+      if (ongoing) {
+        const f = COHORT_FUNNEL[activeCohort];
+        document.getElementById('cohortOngoingBody').textContent =
+          `${f.selected.toLocaleString()} students were selected from ${f.applied.toLocaleString()} applications. ` +
+          `They're working through the 14-week program right now — graduates will appear here once they finish.`;
+        return;
+      }
+
+      if (activeGroup !== 'all') data = data.filter(g => String(g.group) === activeGroup);
+      if (activeCountry !== 'all') data = data.filter(g => g.country === activeCountry);
+      if (gradSearch) data = data.filter(g => g.name.toLowerCase().includes(gradSearch));
+
+      const total = data.length;
+      const totalPages = Math.ceil(total / PAGE_SIZE);
+      if (currentPage > totalPages) currentPage = 1;
+
+      const paged = data.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE);
+
+      document.getElementById('gradCount').textContent =
+        total > 0 ? `Showing ${paged.length} of ${total} graduates` : '';
+
+      const grid = document.getElementById('graduatesGrid');
+
+      if (total === 0) {
+        grid.innerHTML = `<div style="color:var(--text-muted);font-size:0.95rem;padding:2rem 0;grid-column:1/-1;text-align:center;">
         ${allGrads[activeCohort].length === 0 ? 'No graduates added yet for this cohort.' : 'No results found.'}
       </div>`;
-      document.getElementById('gradPagination').innerHTML = '';
-      return;
-    }
+        document.getElementById('gradPagination').innerHTML = '';
+        return;
+      }
 
-    grid.innerHTML = paged.map(g => `
+      grid.innerHTML = paged.map(g => `
       <div class="grad-card">
         <div class="grad-avatar">
           ${g.photo ? `<img src="${escHtml(g.photo)}" alt="${escHtml(g.name)}">` : initials(g.name)}
@@ -534,13 +596,14 @@
         ${g.total ? `<div style="color:var(--accent);font-weight:700;font-size:0.9rem;margin-bottom:0.4rem;">${g.total.toLocaleString()} pts</div>` : ''}
         <span class="grad-badge">✓ Graduated</span>
         ${g.linkedin ? `<a href="${escHtml(g.linkedin)}" target="_blank" rel="noopener" class="grad-linkedin">LinkedIn →</a>` : ''}
+        ${activeCohort === 3 && g.github ? `<a href="${escHtml(g.github)}" target="_blank" rel="noopener" class="grad-linkedin">GitHub →</a>` : ''}
       </div>
     `).join('');
 
-    // Pagination buttons
-    const pg = document.getElementById('gradPagination');
-    if (totalPages <= 1) { pg.innerHTML = ''; return; }
-    pg.innerHTML = Array.from({length: totalPages}, (_, i) => i + 1).map(p => `
+      // Pagination buttons
+      const pg = document.getElementById('gradPagination');
+      if (totalPages <= 1) { pg.innerHTML = ''; return; }
+      pg.innerHTML = Array.from({ length: totalPages }, (_, i) => i + 1).map(p => `
       <button onclick="goPage(${p})" style="
         background:${p === currentPage ? 'var(--accent)' : 'var(--bg-card)'};
         color:${p === currentPage ? '#0d0d0d' : 'var(--text-muted)'};
@@ -548,45 +611,46 @@
         border-radius:8px;padding:6px 14px;font-size:0.875rem;cursor:pointer;font-weight:${p === currentPage ? '700' : '400'};">
         ${p}
       </button>`).join('');
-  }
+    }
 
-  function goPage(p) {
-    currentPage = p;
-    renderGrads();
-    document.getElementById('graduatesGrid').scrollIntoView({behavior:'smooth', block:'start'});
-  }
+    function goPage(p) {
+      currentPage = p;
+      renderGrads();
+      document.getElementById('graduatesGrid').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
 
-  Promise.all([
-    fetch('data/cohort1.json').then(r => r.json()).catch(() => []),
-    fetch('data/cohort2.json').then(r => r.json()).catch(() => []),
-    fetch('data/cohort3.json').then(r => r.ok ? r.json() : []).catch(() => [])
-  ]).then(([c1, c2, c3]) => {
-    allGrads[1] = c1;
-    allGrads[2] = c2;
-    allGrads[3] = Array.isArray(c3) ? c3 : [];
-    updateStats(c1);
-    buildCountryChips(c1);
-    renderGrads();
-  });
-
-  document.querySelectorAll('.cohort-tab').forEach(tab => {
-    tab.addEventListener('click', () => {
-      document.querySelectorAll('.cohort-tab').forEach(t => t.classList.remove('active'));
-      tab.classList.add('active');
-      activeCohort = parseInt(tab.dataset.cohort);
-      gradSearch = ''; activeCountry = 'all'; activeGroup = 'all'; currentPage = 1;
-      document.getElementById('gradSearch').value = '';
-      updateStats(allGrads[activeCohort]);
-      buildCountryChips(allGrads[activeCohort]);
+    Promise.all([
+      fetch('data/cohort1.json').then(r => r.json()).catch(() => []),
+      fetch('data/cohort2.json').then(r => r.json()).catch(() => []),
+      fetch('data/cohort3.json').then(r => r.ok ? r.json() : []).catch(() => [])
+    ]).then(([c1, c2, c3]) => {
+      allGrads[1] = c1;
+      allGrads[2] = c2;
+      allGrads[3] = Array.isArray(c3) ? c3 : [];
+      updateStats(c1);
+      buildCountryChips(c1);
       renderGrads();
     });
-  });
 
-document.getElementById('gradSearch').addEventListener('input', e => {
-    gradSearch = e.target.value.toLowerCase().trim();
-    currentPage = 1;
-    renderGrads();
-  });
-</script>
+    document.querySelectorAll('.cohort-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.cohort-tab').forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        activeCohort = parseInt(tab.dataset.cohort);
+        gradSearch = ''; activeCountry = 'all'; activeGroup = 'all'; currentPage = 1;
+        document.getElementById('gradSearch').value = '';
+        updateStats(allGrads[activeCohort]);
+        buildCountryChips(allGrads[activeCohort]);
+        renderGrads();
+      });
+    });
+
+    document.getElementById('gradSearch').addEventListener('input', e => {
+      gradSearch = e.target.value.toLowerCase().trim();
+      currentPage = 1;
+      renderGrads();
+    });
+  </script>
 </body>
+
 </html>
