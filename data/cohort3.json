@@ -7,5 +7,14 @@
         "linkedin": "https://www.linkedin.com/in/caryee/",
         "github": "https://github.com/chrispok18",
         "photo": "images/graduates/christian-aryee.jpg"
+    },
+    {
+        "name": "Godwin Obi",
+        "country": "Nigeria",
+        "group": "2",
+        "role": "Cloud & DevOps Engineer",
+        "linkedin": "https://www.linkedin.com/in/godwin-obi-008a12177",
+        "github": "https://github.com/GodLoN",
+        "photo": "images/graduates/godwin-obi.jpg"
     }
 ]
